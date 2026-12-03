@@ -17,12 +17,12 @@
 <tr>
 <td align="left">
 
-### 🤖 Large Language Models (LLMs) & AI Agents
-### 🧠 AI for Software Engineering (AI4SE)
-### 💻 Software Engineering for AI (SE4AI)
-### 🔬 Large Language Models for Software Engineering (LLM4SE)
-### ⚙️ GPU Computing & System Optimization
-### 🔍 Mining Software Repositories (MSR)
+#### 🤖 Large Language Models (LLMs) & AI Agents
+#### 🧠 AI for Software Engineering (AI4SE)
+#### 💻 Software Engineering for AI (SE4AI)
+#### 🔬 Large Language Models for Software Engineering (LLM4SE)
+#### ⚙️ GPU Computing & System Optimization
+#### 🔍 Mining Software Repositories (MSR)
 
 </td>
 </tr>
