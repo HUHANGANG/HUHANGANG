@@ -10,19 +10,19 @@
 
 <br>
 
-## λ Current Interests λ
+<h2 align="center">λ Current Interests λ</h2>
 
 <div align="center">
 <table>
 <tr>
 <td align="left">
 
-🤖 Large Language Models (LLMs) & AI Agents<br>
-🧠 AI for Software Engineering (AI4SE)<br>
-💻 Software Engineering for AI (SE4AI)<br>
-🔬 Large Language Models for Software Engineering (LLM4SE)<br>
-⚙️ GPU Computing & System Optimization<br>
-🔍 Mining Software Repositories (MSR)
+### 🤖 Large Language Models (LLMs) & AI Agents
+### 🧠 AI for Software Engineering (AI4SE)
+### 💻 Software Engineering for AI (SE4AI)
+### 🔬 Large Language Models for Software Engineering (LLM4SE)
+### ⚙️ GPU Computing & System Optimization
+### 🔍 Mining Software Repositories (MSR)
 
 </td>
 </tr>
@@ -31,67 +31,49 @@
 
 <br>
 
-## ∑ Tech Stack ∑
+<h2 align="center">∑ Tech Stack ∑</h2>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/c-A8B9CC.svg?style=for-the-badge&logo=c&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/c++-00599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/java-ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/swift-F05138.svg?style=for-the-badge&logo=swift&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/ios-000000.svg?style=for-the-badge&logo=ios&logoColor=white" />&nbsp;
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/spring%20boot-6DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/node.js-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/mariadb-003545.svg?style=for-the-badge&logo=mariadb&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/firebase-FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black" />&nbsp;
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/python-3670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" />&nbsp;
-  <img src="https://img.shields.io/badge/pytorch-EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/numpy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />&nbsp;
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/c-A8B9CC.svg?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/c++-00599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/java-ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/swift-F05138.svg?style=for-the-badge&logo=swift&logoColor=white" />
+  <img src="https://img.shields.io/badge/ios-000000.svg?style=for-the-badge&logo=ios&logoColor=white" />
+  <br>
+  <img src="https://img.shields.io/badge/spring%20boot-6DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/node.js-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/mariadb-003545.svg?style=for-the-badge&logo=mariadb&logoColor=white" />
+  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/firebase-FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black" />
+  <br>
+  <img src="https://img.shields.io/badge/python-3670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  <img src="https://img.shields.io/badge/pytorch-EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/numpy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>
 
 <br>
 
-## ∇ Tools ∇
+<h2 align="center">∇ Tools ∇</h2>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/git-F05033.svg?style=for-the-badge&logo=git&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" />&nbsp;
-  <img src="https://img.shields.io/badge/ubuntu-E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/latex-008080.svg?style=for-the-badge&logo=latex&logoColor=white" />&nbsp;
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/VSCode-007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/intellij%20idea-FE315D.svg?style=for-the-badge&logo=intellijidea&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/xcode-147EFB.svg?style=for-the-badge&logo=xcode&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/jupyter-F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white" />&nbsp;
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/git-F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/ubuntu-E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/latex-008080.svg?style=for-the-badge&logo=latex&logoColor=white" />
+  <br>
+  <img src="https://img.shields.io/badge/VSCode-007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/intellij%20idea-FE315D.svg?style=for-the-badge&logo=intellijidea&logoColor=white" />
+  <img src="https://img.shields.io/badge/xcode-147EFB.svg?style=for-the-badge&logo=xcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/jupyter-F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white" />
+</p>
 
 <br>
 
-## ∂ Contact ∂
+<h2 align="center">∂ Contact ∂</h2>
 
-<div align="center">
-  <a href="mailto:hawngchalmin@gmail.com">
-    <img src="https://img.shields.io/badge/hawngchalmin@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>&nbsp;
-  <a href="https://blog.naver.com/liuxue22_24">
-    <img src="https://img.shields.io/badge/naver%20blog-03C75A.svg?style=for-the-badge&logo=naver&logoColor=white" />
-  </a>&nbsp;
-  <a href="https://rpmx2.tistory.com/">
-    <img src="https://img.shields.io/badge/tistory-000000.svg?style=for-the-badge&logo=tistory&logoColor=white" />
-  </a>
-</div>
+<p align="center">
+  <a href="mailto:hawngchalmin@gmail.com"><img src="https://img.shields.io/badge/hawngchalmin@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://blog.naver.com/liuxue22_24"><img src="https://img.shields.io/badge/naver%20blog-03C75A.svg?style=for-the-badge&logo=naver&logoColor=white" /></a>
+  <a href="https://rpmx2.tistory.com/"><img src="https://img.shields.io/badge/tistory-000000.svg?style=for-the-badge&logo=tistory&logoColor=white" /></a>
+</p>
