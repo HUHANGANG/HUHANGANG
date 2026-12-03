@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=%3E+Exploring+AI+%C3%97+Algorithms+%C3%97+SE;%3E+f(humanity)+%3D+%E2%88%91+ideas+%C2%B7+code;%3E+Student+%40+Harbin+Institute+of+Technology" />
 </div>
 
-<p align="center"><img src="./divider.gif" width="100%" /></p>
+<br>
 
 <p align="center"><img src="./h-interests.gif" /></p>
 
@@ -51,7 +51,7 @@
 </table>
 </div>
 
-<p align="center"><img src="./divider.gif" width="100%" /></p>
+<br>
 
 <p align="center"><img src="./h-stack.gif" /></p>
 
@@ -73,7 +73,7 @@
   <img src="https://img.shields.io/badge/numpy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
 </p>
 
-<p align="center"><img src="./divider.gif" width="100%" /></p>
+<br>
 
 <p align="center"><img src="./h-tools.gif" /></p>
 
@@ -90,7 +90,7 @@
   <img src="https://img.shields.io/badge/jupyter-F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
-<p align="center"><img src="./divider.gif" width="100%" /></p>
+<br>
 
 <p align="center"><img src="./h-contact.gif" /></p>
 
