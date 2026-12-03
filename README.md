@@ -10,9 +10,7 @@
 
 <br>
 
-<h2 align="center">λ Current Interests λ</h2>
-
-<br>
+<p align="center"><img src="./h-interests.gif" /></p>
 
 <div align="center">
 <table>
@@ -33,9 +31,7 @@
 
 <br>
 
-<h2 align="center">∑ Tech Stack ∑</h2>
-
-<br>
+<p align="center"><img src="./h-stack.gif" /></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/c-A8B9CC.svg?style=for-the-badge&logo=c&logoColor=white" />
@@ -57,9 +53,7 @@
 
 <br>
 
-<h2 align="center">∇ Tools ∇</h2>
-
-<br>
+<p align="center"><img src="./h-tools.gif" /></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/git-F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
@@ -76,9 +70,7 @@
 
 <br>
 
-<h2 align="center">∂ Contact ∂</h2>
-
-<br>
+<p align="center"><img src="./h-contact.gif" /></p>
 
 <p align="center">
   <a href="mailto:hawngchalmin@gmail.com"><img src="https://img.shields.io/badge/hawngchalmin@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
