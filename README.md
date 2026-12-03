@@ -1,6 +1,6 @@
 <!--타이틀 부분-->
 <div align="center">
-  <img src="./ode-to-humanity.gif" width="100%" />
+  <img src="./huhangang-banner.gif" width="100%" />
 </div>
 
 <!--타이핑 애니메이션-->
@@ -11,6 +11,8 @@
 <br>
 
 <h2 align="center">λ Current Interests λ</h2>
+
+<br>
 
 <div align="center">
 <table>
@@ -32,6 +34,8 @@
 <br>
 
 <h2 align="center">∑ Tech Stack ∑</h2>
+
+<br>
 
 <p align="center">
   <img src="https://img.shields.io/badge/c-A8B9CC.svg?style=for-the-badge&logo=c&logoColor=white" />
@@ -55,6 +59,8 @@
 
 <h2 align="center">∇ Tools ∇</h2>
 
+<br>
+
 <p align="center">
   <img src="https://img.shields.io/badge/git-F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" />
@@ -71,6 +77,8 @@
 <br>
 
 <h2 align="center">∂ Contact ∂</h2>
+
+<br>
 
 <p align="center">
   <a href="mailto:hawngchalmin@gmail.com"><img src="https://img.shields.io/badge/hawngchalmin@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
