@@ -14,18 +14,40 @@
 
 <div align="center">
 <table>
-<tr>
-<td align="left">
-
-#### 🤖 Large Language Models (LLMs) & AI Agents
-#### 🧠 AI for Software Engineering (AI4SE)
-#### 💻 Software Engineering for AI (SE4AI)
-#### 🔬 Large Language Models for Software Engineering (LLM4SE)
-#### ⚙️ GPU Computing & System Optimization
-#### 🔍 Mining Software Repositories (MSR)
-
-</td>
-</tr>
+  <tr>
+    <td align="center" width="33%">
+      <h1>🤖</h1>
+      <b>Large Language Models<br>& AI Agents</b><br><br>
+      <code>LLMs</code> <code>Agents</code>
+    </td>
+    <td align="center" width="33%">
+      <h1>🧠</h1>
+      <b>AI for<br>Software Engineering</b><br><br>
+      <code>AI4SE</code>
+    </td>
+    <td align="center" width="33%">
+      <h1>💻</h1>
+      <b>Software Engineering<br>for AI</b><br><br>
+      <code>SE4AI</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <h1>🔬</h1>
+      <b>LLMs for<br>Software Engineering</b><br><br>
+      <code>LLM4SE</code>
+    </td>
+    <td align="center" width="33%">
+      <h1>⚙️</h1>
+      <b>GPU Computing<br>& System Optimization</b><br><br>
+      <code>CUDA</code> <code>HPC</code>
+    </td>
+    <td align="center" width="33%">
+      <h1>🔍</h1>
+      <b>Mining Software<br>Repositories</b><br><br>
+      <code>MSR</code>
+    </td>
+  </tr>
 </table>
 </div>
 
